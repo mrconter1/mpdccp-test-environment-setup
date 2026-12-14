@@ -13,21 +13,22 @@ This repository contains a script that automates the setup of a Multi-Path DCCP 
 
 - Ubuntu-based system
 - Sudo privileges
-- QEMU and libvirt installed
+- QEMU and libvirt (the script installs them with apt)
+- `gnome-terminal`, which the script uses to open the VM installs
 
 ## Usage
 
 1. Clone this repository:
    ```
-   git clone https://github.com/yourusername/mpdccp-test-environment-setup.git
+   git clone https://github.com/mrconter1/mpdccp-test-environment-setup.git
    cd mpdccp-test-environment-setup
    ```
 
-2. Ensure you have the required VM images (`mpdccp1c.qcow2` and `mpdccp2s.qcow2`) in your Downloads folder.
+2. Have the VM images `mpdccp1c.qcow2` and `mpdccp2s.qcow2` ready. The script expects them at `/home/rasmus/Downloads/`; change the two `--disk` paths in `run.sh` to where yours are.
 
 3. Run the script with sudo privileges:
    ```
-   sudo bash setup_mpdccp.sh
+   sudo bash run.sh
    ```
 
 4. Follow the on-screen prompts and wait for the setup to complete.
